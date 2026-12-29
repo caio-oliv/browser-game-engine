@@ -40,7 +40,7 @@ abstract class Application {
 
 	public pushOverlay = (overlay: Layer): void => {
 		this.overlayQueue.add(overlay);
-		overlay.onDetach();
+		overlay.onAttach();
 	}
 
 	public popOverlay = (overlay: Layer): boolean => {
